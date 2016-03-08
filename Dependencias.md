@@ -6,3 +6,9 @@ Es necesario instalar:
 Recomendado crear un virtualenv
 
 $ sudo apt-get install virtualenv
+
+en el ambiente virtual instalar las dependencias:
+$ sudo apt-get install zlib1g-dev 
+$ sudo apt-get install freeglut3-dev
+despues 
+$ pip install kivy
